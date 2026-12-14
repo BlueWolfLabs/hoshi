@@ -14,13 +14,16 @@ def main():
     a = ap.parse_args()
     from .api import Hoshi
     ocr = Hoshi.from_pretrained(a.weights, photo={"auto": "auto", "on": True, "off": False}[a.photo])
-    for f in map(Path, a.files):
-        md = "\n\n---\n\n".join(ocr.read_pdf(f)) if f.suffix.lower() == ".pdf" else ocr.read(f)
-        if a.out:
-            Path(a.out).mkdir(parents=True, exist_ok=True)
-            (Path(a.out) / f"{f.stem}.md").write_text(md, encoding="utf-8")
-        else:
-            print(md)
+    try:
+        for f in map(Path, a.files):
+            md = "\n\n---\n\n".join(ocr.read_pdf(f)) if f.suffix.lower() == ".pdf" else ocr.read(f)
+            if a.out:
+                Path(a.out).mkdir(parents=True, exist_ok=True)
+                (Path(a.out) / f"{f.stem}.md").write_text(md, encoding="utf-8")
+            else:
+                print(md, flush=True)
+    finally:
+        ocr.close()
 
 
 if __name__ == "__main__":

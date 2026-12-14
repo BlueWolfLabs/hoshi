@@ -70,10 +70,13 @@ class Hoshi:
 
     async def _read_many(self, images: list[bytes]) -> list[dict]:
         whichs = [self._which(i) for i in images]
-        # start every engine this batch needs BEFORE any reading, one after the other: a second vLLM engine that
-        # measures GPU memory while the first one is already reading can fail or hang (14.12.2026, two weight sets on
-        # one 24 GB card)
-        for w in dict.fromkeys(whichs):
+        # Start every engine BEFORE any reading, one after the other. A second vLLM engine that starts after the first
+        # one has read pages hangs on a 24 GB card (14.12.2026: CLI with a PDF, then a photo). In auto mode both weight
+        # sets are started on the first call, so a later call never has to start one.
+        need = list(dict.fromkeys(whichs))
+        if self.photo == "auto" and self.dirs["photo"] and self.router:
+            need = ["base", "photo"]
+        for w in need:
             await self._chain(w)
 
         async def one(img, which):
