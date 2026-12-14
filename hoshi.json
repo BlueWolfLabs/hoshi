@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "base": "base",
+  "base_repo": "StarDoc-AI/TeleOCR",
+  "base_revision": "a32e21d4f766317a6f42f341be57d374362bf843",
+  "photo": "photo",
+  "router": "page_router.npz"
+}

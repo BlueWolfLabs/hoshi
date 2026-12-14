@@ -1,0 +1,26 @@
+Hoshi
+Copyright 2026 Blue Wolf Labs.
+Licensed under the Hoshi License 1.0 (see LICENSE). Open weights, not open source.
+
+This product includes components from third parties, under their own licenses:
+
+1. TeleOCR model weights
+   Copyright (c) 2026 China Telecom AI Technology Co., Ltd.
+   Licensed under the Apache License, Version 2.0 (see licenses/APACHE-2.0.txt).
+   Source: https://huggingface.co/StarDoc-AI/TeleOCR (revision a32e21d4f766317a6f42f341be57d374362bf843)
+   - The Hoshi "base" weights are these weights, UNCHANGED (downloaded from the source above, or copied unmodified).
+   - The Hoshi "photo" weights are a MODIFIED version of these weights: Blue Wolf Labs changed them by fine-tuning.
+   No code from the TeleOCR GitHub repository is included in Hoshi.
+
+2. mineru-vl-utils (three files in hoshi/_vendor/mineru_vl_utils/, unmodified)
+   Copyright (c) Opendatalab.
+   Licensed under the Apache License, Version 2.0 (copy in hoshi/_vendor/mineru_vl_utils/LICENSE).
+   Source: https://pypi.org/project/mineru-vl-utils/ (releases 0.2.1, 0.2.3 and 1.2.1)
+
+3. docTR page orientation classifier weights (hoshi/orient/doctr_page_orientation.npz, converted to NumPy format)
+   Copyright (C) Mindee.
+   Licensed under the Apache License, Version 2.0 (copy in hoshi/orient/DOCTR_LICENSE.txt).
+   Source: https://github.com/mindee/doctr (mobilenet_v3_small_page_orientation, v0.8.1)
+
+Hoshi depends on further open-source packages that are installed separately (for example vLLM, Transformers, PyTorch,
+Pillow, NumPy, OpenCV, pypdfium2, fast-langdetect). They are not part of this distribution; their own licenses apply.

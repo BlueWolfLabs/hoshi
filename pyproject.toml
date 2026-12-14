@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hoshi-ocr"
+version = "1.0.0"
+description = "Hoshi: open-weights document reader (page images and PDFs to Markdown with tables and formulas) by Blue Wolf Labs"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [{ name = "Blue Wolf Labs" }]
+dependencies = [
+  "pillow>=10",
+  "numpy>=1.24",
+  "opencv-python-headless>=4.8",
+  "pypdfium2>=4.30",
+  "loguru>=0.7",
+  "pydantic>=2",
+  "fast-langdetect>=0.2.5,<0.3",
+  "huggingface_hub>=0.24",
+]
+
+[project.optional-dependencies]
+# reading needs one NVIDIA GPU; these are the versions Hoshi was checked with
+gpu = ["vllm==0.11.0", "transformers==4.57.1"]
+
+[project.scripts]
+hoshi = "hoshi.__main__:main"
+
+# vLLM loads this in every engine process (Hoshi needs a Qwen3 language model inside Qwen2.5-VL)
+[project.entry-points."vllm.general_plugins"]
+hoshi = "hoshi.vllm_plugin:register"
+
+[project.urls]
+Homepage = "https://bluewolflabs.ai"
+
+[tool.setuptools]
+license-files = ["LICENSE", "NOTICE", "licenses/*"]
+
+[tool.setuptools.packages.find]
+include = ["hoshi*"]
+
+[tool.setuptools.package-data]
+"hoshi.orient" = ["*.npz", "*.txt"]
+"hoshi._vendor.mineru_vl_utils" = ["LICENSE", "README.md"]

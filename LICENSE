@@ -1,0 +1,173 @@
+HOSHI LICENSE
+Version 1.0, December 2026
+
+Hoshi is released as "open weights". It is NOT open source software, and this license is NOT an open source license.
+
+Licensor: Maximilian Hermann, trading as Blue Wolf Labs, Kinsdorf 28, 8342 Gnas, Austria ("we", "us").
+Contact: through the contact options on https://bluewolflabs.ai.
+
+By downloading, using, copying, modifying or distributing any part of the Materials, You accept this license. If You
+do not accept it, You may not do any of these things.
+
+ALL RIGHTS IN THE MATERIALS THAT ARE NOT EXPRESSLY GRANTED IN THIS LICENSE ARE RESERVED BY US.
+
+
+1. DEFINITIONS
+
+"Materials" means the Hoshi model weights, the Hoshi software package and its source code, the page router data,
+configuration files and documentation that we make available under this license, in whole or in part, in any form.
+
+"Derivative" means any work based on the Materials or any part of them, including fine-tuned, merged, pruned,
+quantized, converted, distilled or otherwise modified weights, any software that contains modified parts of the
+Materials, and any model trained on outputs of the Materials for the purpose of reproducing their behaviour.
+
+"Third-Party Components" means the parts of the Materials that we received from others under their own licenses, as
+listed in the NOTICE file (in particular the unchanged TeleOCR base weights and parts of mineru-vl-utils and docTR,
+all under the Apache License 2.0).
+
+"You" means the individual or legal entity that exercises rights under this license, together with all its
+Affiliates. "Affiliate" means any entity that directly or indirectly controls, is controlled by, or is under common
+control with You; "control" means ownership of more than 50 % of the shares or voting rights, or the power to direct
+the management in any other way.
+
+"Group Revenue" means the total gross revenue (turnover before costs and taxes) from all sources of You and all Your
+Affiliates together, in one calendar month, converted to US dollars at the average exchange rate of that month.
+
+"Hosted Service" means making the functionality of the Materials or of a Derivative available to third parties over a
+network, for example as an API, a software-as-a-service product, a cloud, marketplace or inference endpoint, a
+document conversion or OCR service, or a managed model offering, whether paid or free.
+
+
+2. LICENSE GRANT
+
+Subject to all terms of this license, we grant You a worldwide, non-exclusive, non-transferable, non-sublicensable,
+royalty-free and revocable (only as set out in section 10) license to use, reproduce and modify the Materials, to
+create Derivatives, and to distribute the Materials and Derivatives as allowed in section 4.
+
+
+3. LIMITS OF THE FREE LICENSE
+
+3.1 Revenue limit. The license in section 2 applies only as long as Your Group Revenue has not exceeded US$30,000 in
+any calendar month within the last twelve months. Once it has, the license in section 2 ends for You at the end of
+the following calendar month, and You need a separate written commercial license from us to continue any use. Revenue
+of all Affiliates counts, and splitting activities between entities does not avoid the limit.
+
+3.2 Use for others. If You use the Materials or a Derivative on behalf of or for the benefit of another person or
+entity (for example as a contractor, consultant or service provider), the revenue limit in section 3.1 also applies to
+that person or entity and its Affiliates.
+
+3.3 Proof. On our request, You will confirm in writing within 30 days that You meet section 3.1, and give us
+reasonable evidence of Your Group Revenue. If You do not, the license in section 2 ends for You.
+
+3.4 No Hosted Service. You may not offer the Materials or any Derivative as, or as part of, a Hosted Service unless we
+have agreed to it in writing. Using the Materials for Your own internal purposes, on hardware or cloud instances that
+You control, is allowed.
+
+3.5 No resale. You may not sell, rent, lease or sublicense the Materials or any Derivative, include them in a paid
+product, or charge any fee for access to them.
+
+3.6 Lawful use. You may not use the Materials or any Derivative in violation of applicable law, including data
+protection, privacy, consumer protection, export control and sanctions laws.
+
+3.7 No circumvention. You may not remove, change or hide license, copyright or attribution notices, and You may not
+help others to do anything You are not allowed to do under this license.
+
+
+4. DISTRIBUTION
+
+You may distribute unmodified copies of the Materials, and Derivatives, only free of charge and only if You:
+(a) give every recipient a copy of this license and of the NOTICE file;
+(b) keep all copyright, license and attribution notices contained in the Materials;
+(c) state prominently that the work is based on Hoshi by Blue Wolf Labs ("Built with Hoshi") and, for Derivatives,
+    which changes You made; and
+(d) distribute Derivatives only under this license, so that every recipient is bound by it.
+
+
+5. THIRD-PARTY COMPONENTS
+
+The Third-Party Components remain under their own licenses, listed in the NOTICE file. Nothing in this license limits
+any right You have under those licenses for those components on their own; for example, the unchanged TeleOCR base
+weights stay available under the Apache License 2.0. The limits in this license apply to everything else in the
+Materials, including our modifications of Third-Party Components (such as the Hoshi photo weights). When You
+distribute Third-Party Components, You must also meet the conditions of their licenses.
+
+
+6. CHANGES AND FUTURE VERSIONS
+
+6.1 We may change this license at any time and publish new versions of it. We may release future versions of the
+Materials, including updated weights, under a new version of this license or under entirely different terms.
+
+6.2 A copy of the Materials remains under the license version that came with it, unless You choose to accept a newer
+version. Section 10 is not affected by this.
+
+6.3 We are not obliged to publish, maintain, support, update or keep available any version of the Materials.
+
+
+7. OUTPUTS AND FEEDBACK
+
+7.1 We claim no rights in the text, tables or other outputs You generate with the Materials. You alone are
+responsible for Your use of the outputs and for checking them.
+
+7.2 If You send us feedback, suggestions or improvements, we may use them without restriction and without payment.
+
+
+8. NAMES AND TRADEMARKS
+
+This license grants no right to use the names "Blue Wolf Labs", "Hoshi", "Tsuki" or "Taiyo", our logos or any other
+of our marks, except to state the attribution required in section 4(c). You may not suggest that we endorse or are
+connected with You or Your products.
+
+
+9. NO WARRANTY, LIABILITY
+
+9.1 THE MATERIALS ARE PROVIDED FREE OF CHARGE AND "AS IS", WITHOUT ANY WARRANTY OR GUARANTEE OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING WARRANTIES OF TITLE, NON-INFRINGEMENT, ACCURACY, MERCHANTABILITY OR FITNESS FOR A PARTICULAR
+PURPOSE. OCR OUTPUT CAN BE WRONG OR INCOMPLETE.
+
+9.2 To the extent permitted by law, we are liable only for damage caused by us intentionally or with gross negligence.
+Any further liability, in particular for slight negligence, for indirect or consequential damage, lost profit, lost
+data, business interruption and claims of third parties, is excluded. This does not limit liability for personal
+injury or liability that cannot be excluded under mandatory law (such as the Austrian Product Liability Act).
+
+9.3 You will indemnify and hold us harmless from all claims of third parties, including reasonable legal costs, that
+arise from Your use or distribution of the Materials or Derivatives in breach of this license or of applicable law.
+
+
+10. TERMINATION
+
+10.1 This license ends automatically, without notice, if You breach any of its terms, or if You start legal
+proceedings against us claiming that the Materials infringe any of Your rights.
+
+10.2 When the license ends, You must stop all use and distribution of the Materials and Your Derivatives and delete
+all copies in Your possession or control. Recipients who received copies from You in accordance with this license
+keep their license as long as they comply with it.
+
+10.3 Sections 3.3, 5, 7, 8, 9, 10, 11 and 12 survive the end of this license. Our other rights and remedies remain
+unaffected.
+
+
+11. GOVERNING LAW AND JURISDICTION
+
+11.1 This license and all disputes arising from or in connection with it are governed by the laws of the Republic of
+Austria, excluding its conflict-of-law rules and the UN Convention on Contracts for the International Sale of Goods.
+
+11.2 The court with subject-matter jurisdiction for 8342 Gnas, Austria, has exclusive jurisdiction: the
+Bezirksgericht Feldbach, or the Landesgericht fuer Zivilrechtssachen Graz where it is competent by the amount in
+dispute. We may also bring proceedings against You at any other court that is competent for You.
+
+11.3 If You are a consumer, sections 11.1 and 11.2 do not deprive You of the protection of mandatory consumer law of
+Your country of habitual residence or of any jurisdiction that such law gives You.
+
+
+12. GENERAL
+
+12.1 If any provision of this license is invalid or unenforceable, the rest remains in force, and the provision is
+replaced by a valid one that comes as close as possible to its purpose.
+
+12.2 If we do not enforce a provision, or enforce it late, this is not a waiver of it.
+
+12.3 We may transfer this license and all our rights and obligations under it to a successor, in particular to a
+company that we found or control. You may not transfer Your rights under this license.
+
+12.4 This license is the complete agreement between You and us about the Materials, unless we have agreed otherwise in
+writing. Only the English text is binding; translations are for information only.
