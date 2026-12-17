@@ -13,9 +13,9 @@ into clean Markdown: text in reading order, headings, lists, tables as HTML and 
 
 ## Benchmark
 
-On the official [PureDocBench leaderboard](https://huggingface.co/spaces/zhihengli-casia/PureDocBench-Leaderboard)
-(listed on 13 December 2026), Hoshi is **#2 on the Clean track with 88.49**, behind only our hosted model Tsuki, with
-1.47B parameters. Overall it scores **79.93**, on par with GLM-5.3-Flash (321B total parameters). PureDocBench has
+On the official [PureDocBench leaderboard](https://zhihengli-casia.github.io/PureDocBench/leaderboard.html)
+(84 models, listed on 13 December 2026), Hoshi is **#2 of 84 on the Clean track with 88.49**, behind only our hosted
+model Tsuki, with 1.47B parameters. Overall it scores **79.93**, on par with GLM-5.3-Flash (321B total parameters). PureDocBench has
 1,475 pages, each as a clean file, a scan and a camera photo; the overall score is the mean over the three.
 
 | Model | Parameters | Clean | Scanned | Photo | Overall |
