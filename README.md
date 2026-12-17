@@ -14,15 +14,16 @@ into clean Markdown: text in reading order, headings, lists, tables as HTML and 
 ## Benchmark
 
 On the official [PureDocBench leaderboard](https://huggingface.co/spaces/zhihengli-casia/PureDocBench-Leaderboard)
-(60 models, listed on 13 December 2026), Hoshi is in **place 2 with 79.93**. PureDocBench has 1,475 pages, each as a
-clean file, a scan and a camera photo; the score is the mean over the three.
+(listed on 13 December 2026), Hoshi is **#2 on the Clean track with 88.49**, behind only our hosted model Tsuki, with
+1.47B parameters. Overall it scores **79.93**, on par with GLM-5.3-Flash (321B total parameters). PureDocBench has
+1,475 pages, each as a clean file, a scan and a camera photo; the overall score is the mean over the three.
 
-| Place | Model | Parameters | Clean | Scanned | Photo | Score |
-|---|---|---|---|---|---|---|
-| 1 | Tsuki (Blue Wolf Labs, hosted only) | 7.58B | 89.01 | 82.01 | 72.56 | **81.19** |
-| 2 | **Hoshi** (this repository) | **1.47B** | 88.49 | 80.44 | 70.86 | **79.93** |
-| 3 | GLM-5.3-Flash | 321B total, 18B active | 83.04 | 81.03 | 74.99 | 79.69 |
-| 4 | TeleOCR (the base of Hoshi) | | 87.16 | 79.40 | 69.08 | 78.55 |
+| Model | Parameters | Clean | Scanned | Photo | Overall |
+|---|---|---|---|---|---|
+| Tsuki (Blue Wolf Labs, hosted only) | | **89.01** | 82.01 | 72.56 | 81.19 |
+| **Hoshi** (this repository) | **1.47B** | **88.49** | 80.44 | 70.86 | 79.93 |
+| TeleOCR (the base of Hoshi) | | 87.16 | 79.40 | 69.08 | 78.55 |
+| GLM-5.3-Flash | 321B total, 18B active | 83.04 | 81.03 | 74.99 | 79.69 |
 
 Our two entries are marked author-reported on the leaderboard: we ran the benchmark with its own evaluator against
 the ground truth of 28 July 2026, the version the other scores use. Hoshi and GLM-5.3-Flash are within noise of each
